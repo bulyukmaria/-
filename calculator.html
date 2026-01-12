@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Калькулятор</title>
+  <style>
+    body {
+      background-color: #171717;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    .calculator {
+      background-color: #2d2d2d;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    
+    .result {
+      width: 220px;
+      height: 60px;
+      margin-bottom: 15px;
+      padding-right: 10px;
+      background-color: #3a3a3a;
+      text-align: right;
+      color: #ffffff;
+      font-size: 2rem;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      overflow: hidden;
+    }
+    
+    .my-btn {
+      margin-right: 5px;
+      margin-top: 5px;
+      width: 50px;
+      height: 50px;
+      border: none;
+      background: #515151;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.1s ease;
+      border-radius: 50%;
+    }
+    
+    .my-btn:hover {
+      background: #0c5db9;
+    }
+    
+    .my-btn:active {
+      transform: scale(0.95);
+    }
+    
+    .my-btn.primary {
+      background: #f10075;
+    }
+    
+    .my-btn.secondary {
+      background: #2f00bb;
+    }
+    
+    .my-btn.execute {
+      width: 110px;
+      border-radius: 5px;
+    }
+    
+    .button-row {
+      display: flex;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="calculator">
+    <div id="result" class="result">
+      0
+    </div>
+
+    <div class="buttons">
+      <div class="button-row">
+        <button id="btn_op_clear" class="my-btn secondary">C</button>
+        <button id="btn_op_sign" class="my-btn secondary">+/-</button>
+        <button id="btn_op_percent" class="my-btn secondary">%</button>
+        <button id="btn_op_div" class="my-btn primary">/</button>
+      </div>
+
+      <div class="button-row">
+        <button id="btn_digit_7" class="my-btn">7</button>
+        <button id="btn_digit_8" class="my-btn">8</button>
+        <button id="btn_digit_9" class="my-btn">9</button>
+        <button id="btn_op_mult" class="my-btn primary">x</button>
+      </div>
+
+      <div class="button-row">
+        <button id="btn_digit_4" class="my-btn">4</button>
+        <button id="btn_digit_5" class="my-btn">5</button>
+        <button id="btn_digit_6" class="my-btn">6</button>
+        <button id="btn_op_minus" class="my-btn primary">-</button>
+      </div>
+
+      <div class="button-row">
+        <button id="btn_digit_1" class="my-btn">1</button>
+        <button id="btn_digit_2" class="my-btn">2</button>
+        <button id="btn_digit_3" class="my-btn">3</button>
+        <button id="btn_op_plus" class="my-btn primary">+</button>
+      </div>
+
+      <div class="button-row">
+        <button id="btn_digit_0" class="my-btn">0</button>
+        <button id="btn_digit_dot" class="my-btn">.</button>
+        <button id="btn_op_equal" class="my-btn primary execute">=</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

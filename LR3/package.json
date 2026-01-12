@@ -1,0 +1,9 @@
+{
+  "name": "web-labs-lab3",
+  "version": "1.0.0",
+  "description": "ЛР 3. Простое веб-приложение. Верстка.",
+  "scripts": {
+    "start": "live-server"
+  }
+}
+

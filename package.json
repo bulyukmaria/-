@@ -1,0 +1,13 @@
+{
+  "name": "lab6-frontend-fetch",
+  "version": "1.0.0",
+  "description": "ЛР 6. Async/Await, fetch, сборка клиентской части.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}

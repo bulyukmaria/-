@@ -1,0 +1,9 @@
+{
+  "name": "lab5-frontend-api",
+  "version": "1.0.0",
+  "description": "ЛР 5. Простое веб-приложение. Работа с API (XHR).",
+  "scripts": {
+    "start": "npx live-server ."
+  }
+}
+
